@@ -1,0 +1,188 @@
+{
+  "model_name": "M4 Hybrid PSO\u2013CatBoost",
+  "version": "1.0",
+  "trained_at": "2026-10-31 09:10:20",
+  "seed": 42,
+  "threshold": 0.44,
+  "selected_features": [
+    "num_active_lending_apps",
+    "total_loan_outstanding_idr",
+    "loan_tenor_months",
+    "primary_loan_purpose",
+    "debt_service_ratio"
+  ],
+  "all_features": [
+    "age",
+    "gender",
+    "province",
+    "education_level",
+    "employment_status",
+    "monthly_income_idr",
+    "regional_minimum_wage_umr_idr",
+    "num_active_lending_apps",
+    "total_loan_outstanding_idr",
+    "credit_limit_granted_idr",
+    "loan_tenor_months",
+    "daily_interest_rate_pct",
+    "primary_loan_purpose",
+    "debt_to_income_ratio",
+    "income_to_umr_ratio",
+    "credit_limit_utilization_ratio",
+    "monthly_installment_estimate_idr",
+    "debt_service_ratio",
+    "disposable_income_after_debt_idr"
+  ],
+  "cat_features": [
+    "gender",
+    "province",
+    "education_level",
+    "employment_status",
+    "primary_loan_purpose"
+  ],
+  "num_features": [
+    "age",
+    "monthly_income_idr",
+    "regional_minimum_wage_umr_idr",
+    "num_active_lending_apps",
+    "total_loan_outstanding_idr",
+    "credit_limit_granted_idr",
+    "loan_tenor_months",
+    "daily_interest_rate_pct",
+    "debt_to_income_ratio",
+    "income_to_umr_ratio",
+    "credit_limit_utilization_ratio",
+    "monthly_installment_estimate_idr",
+    "debt_service_ratio",
+    "disposable_income_after_debt_idr"
+  ],
+  "categories": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "province": [
+      "Bali",
+      "Banten",
+      "DI Yogyakarta",
+      "DKI Jakarta",
+      "Jawa Barat",
+      "Jawa Tengah",
+      "Jawa Timur",
+      "Kalimantan Timur",
+      "Lampung",
+      "Riau",
+      "Sulawesi Selatan",
+      "Sumatera Utara"
+    ],
+    "education_level": [
+      "Bachelor (S1)",
+      "Diploma (D3)",
+      "High School / SMK",
+      "Master (S2)"
+    ],
+    "employment_status": [
+      "Civil Servant / BUMN",
+      "Digital Freelancer / Creator",
+      "Entry-Level / Jobseeker",
+      "Formal Private Employee",
+      "Gig Worker / Ojol",
+      "Micro-Entrepreneur / UMKM"
+    ],
+    "primary_loan_purpose": [
+      "Daily Living & Emergency Buffer",
+      "Debt Refinancing / Gali Lubang",
+      "Gadget & Electronics Paylater",
+      "Lifestyle, Concert & FOMO Travel",
+      "Micro-Business Working Capital",
+      "Online Gambling / Speculative Trading"
+    ]
+  },
+  "medians": {
+    "age": 26.0,
+    "monthly_income_idr": 5290000.0,
+    "regional_minimum_wage_umr_idr": 2900000.0,
+    "num_active_lending_apps": 4.0,
+    "total_loan_outstanding_idr": 7265000.0,
+    "credit_limit_granted_idr": 13335000.0,
+    "loan_tenor_months": 3.0,
+    "daily_interest_rate_pct": 0.24,
+    "debt_to_income_ratio": 1.39,
+    "income_to_umr_ratio": 1.8,
+    "credit_limit_utilization_ratio": 0.55995,
+    "monthly_installment_estimate_idr": 2850115.0,
+    "debt_service_ratio": 0.53435,
+    "disposable_income_after_debt_idr": 1917375.0
+  },
+  "num_ranges": {
+    "age": [
+      18.0,
+      35.0
+    ],
+    "monthly_income_idr": [
+      1500000.0,
+      28000000.0
+    ],
+    "regional_minimum_wage_umr_idr": [
+      2100000.0,
+      5350000.0
+    ],
+    "num_active_lending_apps": [
+      1.0,
+      12.0
+    ],
+    "total_loan_outstanding_idr": [
+      510000.0,
+      65000000.0
+    ],
+    "credit_limit_granted_idr": [
+      1890000.0,
+      80000000.0
+    ],
+    "loan_tenor_months": [
+      1.0,
+      24.0
+    ],
+    "daily_interest_rate_pct": [
+      0.1,
+      0.4
+    ],
+    "debt_to_income_ratio": [
+      0.25,
+      5.07
+    ],
+    "income_to_umr_ratio": [
+      0.6,
+      6.15
+    ],
+    "credit_limit_utilization_ratio": [
+      0.1995,
+      1.2492
+    ],
+    "monthly_installment_estimate_idr": [
+      85307.0,
+      71630000.0
+    ],
+    "debt_service_ratio": [
+      0.0327,
+      5.3506
+    ],
+    "disposable_income_after_debt_idr": [
+      -54479080.0,
+      24600412.0
+    ]
+  },
+  "hyperparameters": {
+    "iterations": 299,
+    "learning_rate": 0.027425817924482697,
+    "depth": 6,
+    "l2_leaf_reg": 5.46994661846935
+  },
+  "test_metrics_thr_oof": {
+    "threshold": 0.44,
+    "accuracy": 0.9645,
+    "precision": 0.9275929549902152,
+    "recall": 0.9330708661417323,
+    "f1": 0.930323846908734,
+    "auc": 0.9943834307909902
+  }
+}
